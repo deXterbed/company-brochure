@@ -19,7 +19,7 @@ setup(
     description="A tool that generates professional company brochures from website content using OpenAI's GPT models",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/company-brochure-generator",
+    url="https://github.com/deXterbed/company-brochure-generator",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -41,12 +41,12 @@ setup(
     install_requires=requirements,
     entry_points={
         "console_scripts": [
-            "company-brochure=run:main",
+            "company-brochure=company_brochure.cli:main",
         ],
     },
     keywords="ai, openai, brochure, website, scraping, marketing",
     project_urls={
-        "Bug Reports": "https://github.com/yourusername/company-brochure-generator/issues",
-        "Source": "https://github.com/yourusername/company-brochure-generator",
+        "Bug Reports": "https://github.com/deXterbed/company-brochure-generator/issues",
+        "Source": "https://github.com/deXterbed/company-brochure-generator",
     },
 )

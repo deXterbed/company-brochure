@@ -6,8 +6,12 @@ This script demonstrates how to use the BrochureGenerator class
 programmatically in your own Python code.
 """
 
-from run import BrochureGenerator
+from company_brochure import BrochureGenerator
+from dotenv import load_dotenv
 import os
+
+# Load environment variables
+load_dotenv()
 
 def main():
     # Example 1: Basic usage
